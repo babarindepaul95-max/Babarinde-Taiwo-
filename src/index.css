@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #002068;
+  --color-primary-container: #003399;
+  --color-on-primary: #ffffff;
+  --color-primary-fixed: #dce1ff;
+  --color-on-primary-fixed: #00164e;
+  --color-on-primary-fixed-variant: #153ea3;
+  --color-on-primary-container: #8aa4ff;
+  
+  --color-secondary: #435b9f;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #9cb4fe;
+  --color-on-secondary-container: #2a4486;
+  --color-secondary-fixed: #dbe1ff;
+  --color-secondary-fixed-dim: #b3c5ff;
+  --color-on-secondary-fixed: #00174a;
+  --color-on-secondary-fixed-variant: #2a4386;
+  
+  --color-tertiary: #745b00;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #d0a600;
+  --color-on-tertiary-container: #4f3d00;
+  --color-tertiary-fixed: #ffe08b;
+  --color-tertiary-fixed-dim: #f1c100;
+  --color-on-tertiary-fixed: #241a00;
+  --color-on-tertiary-fixed-variant: #584400;
+  
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --color-background: #f7f9fc;
+  --color-on-background: #191c1e;
+  
+  --color-surface: #f7f9fc;
+  --color-on-surface: #191c1e;
+  --color-surface-variant: #e0e3e6;
+  --color-on-surface-variant: #444653;
+  --color-surface-dim: #d8dadd;
+  --color-surface-bright: #f7f9fc;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f4f7;
+  --color-surface-container: #eceef1;
+  --color-surface-container-high: #e6e8eb;
+  --color-surface-container-highest: #e0e3e6;
+  
+  --color-outline: #747684;
+  --color-outline-variant: #c4c5d5;
+  --color-inverse-surface: #2d3133;
+  --color-inverse-on-surface: #eff1f4;
+  --color-inverse-primary: #b5c4ff;
+  --color-surface-tint: #3557bc;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #002068 0%, #003399 100%);
+}
+
+.glass-nav {
+  @apply bg-surface/80 backdrop-blur-md;
+}
